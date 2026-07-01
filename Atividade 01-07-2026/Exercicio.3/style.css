@@ -1,0 +1,38 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    margin:40px;
+}
+
+h1{
+    text-align:center;
+    color:#0d47a1;
+}
+
+.galeria{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    box-shadow:2px 2px 8px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card img{
+    max-width:100%;
+    height:auto;
+}
+
+.preco{
+    color:#1565c0;
+    font-size:24px;
+    font-weight:bold;
+}

@@ -1,0 +1,27 @@
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:#1565c0;
+    padding:15px;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+}
+
+section{
+    padding:80px 20px;
+    min-height:500px;
+}
